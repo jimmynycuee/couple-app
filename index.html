@@ -16,10 +16,32 @@
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="icon" href="./icon-192.png" />
     <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
-    <script type="module" crossorigin src="./assets/index-BuXjvSJP.js"></script>
-    <link rel="stylesheet" crossorigin href="./assets/index-BYWgdpdB.css">
+    <!-- iOS 在網頁回來之前顯示的圖，加到主畫面時就存起來。改了 #splash 之後執行 node scripts/icons.mjs 重新產生 -->
+    <link rel="apple-touch-startup-image" href="./splash/750x1334.png" media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" />
+    <link rel="apple-touch-startup-image" href="./splash/1242x2208.png" media="(device-width: 414px) and (device-height: 736px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" />
+    <link rel="apple-touch-startup-image" href="./splash/1125x2436.png" media="(device-width: 375px) and (device-height: 812px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" />
+    <link rel="apple-touch-startup-image" href="./splash/828x1792.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)" />
+    <link rel="apple-touch-startup-image" href="./splash/1242x2688.png" media="(device-width: 414px) and (device-height: 896px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" />
+    <link rel="apple-touch-startup-image" href="./splash/1170x2532.png" media="(device-width: 390px) and (device-height: 844px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" />
+    <link rel="apple-touch-startup-image" href="./splash/1179x2556.png" media="(device-width: 393px) and (device-height: 852px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" />
+    <link rel="apple-touch-startup-image" href="./splash/1206x2622.png" media="(device-width: 402px) and (device-height: 874px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" />
+    <link rel="apple-touch-startup-image" href="./splash/1260x2736.png" media="(device-width: 420px) and (device-height: 912px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" />
+    <link rel="apple-touch-startup-image" href="./splash/1284x2778.png" media="(device-width: 428px) and (device-height: 926px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" />
+    <link rel="apple-touch-startup-image" href="./splash/1290x2796.png" media="(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" />
+    <link rel="apple-touch-startup-image" href="./splash/1320x2868.png" media="(device-width: 440px) and (device-height: 956px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" />
+    <link rel="apple-touch-startup-image" href="./splash/1398x2034.png" media="(device-width: 466px) and (device-height: 678px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" />
+    <link rel="apple-touch-startup-image" href="./splash/2007x2853.png" media="(device-width: 669px) and (device-height: 951px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)" />
+    <style>html{background:var(--bg,#121214)}#splash{z-index:20;pointer-events:none;height:100lvh;position:fixed;inset:0 0 auto}#splash[hidden]{display:none}#splash:before{content:"";background:var(--bg,#121214);position:absolute;inset:0}#splash svg{width:92px;height:86.7px;position:absolute;top:calc(min(102vw,52lvh) - 43px);left:calc(50vw - 46px);overflow:visible}#splash path{fill:#a9dcc0;animation:.9s infinite hop}#splash g path{fill:#f5b3bd;animation-delay:-.45s}@keyframes hop{0%,50%,to{animation-timing-function:cubic-bezier(.33,.67,.4,1);transform:none}25%{animation-timing-function:cubic-bezier(.6,0,.67,.33);transform:translateY(-26px)}}@media (prefers-reduced-motion:reduce){#splash path{animation:none}}</style>
+    <script type="module" crossorigin src="./assets/index-DT41Paz_.js"></script>
   </head>
   <body>
+    <div id="splash" role="status" aria-label="載入中">
+      <svg viewBox="152 144 208 196" aria-hidden="true">
+        <path d="M242 242C242 275.87 205.33 297.04 176 280.11C146.67 263.17 146.67 220.83 176 203.89C205.33 186.96 242 208.13 242 242Z" />
+        <g transform="matrix(-1 0 0 1 512 0)"><path d="M242 242C242 275.87 205.33 297.04 176 280.11C146.67 263.17 146.67 220.83 176 203.89C205.33 186.96 242 208.13 242 242Z" /></g>
+      </svg>
+    </div>
+    <link rel="stylesheet" crossorigin href="./assets/index-Dggfa9DF.css">
     <div id="root"></div>
   </body>
 </html>
